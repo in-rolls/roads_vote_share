@@ -2,6 +2,8 @@
 
 [Article](https://doi.org/10.1086/726973) · [Deposited scripts](upstream/dataverse/0_Scripts) · [File fingerprints](upstream/dataverse/inputs.sha256)
 
+The original Goyal replication scripts come from [Harvard Dataverse](https://doi.org/10.7910/DVN/AVGNPB). The [DataCite record](https://api.datacite.org/dois/10.7910/DVN/AVGNPB) lists CC0 for that deposit. This independent review keeps the analysis datasets local.
+
 ## Computational reproduction
 
 Using the deposited Stata data, R reproduces all 25 coefficients, standard errors and sample sizes across [Tables 1 and 2](reproduction/elections.csv), [Table 3, D7 and D8](reproduction/booths.csv) and [C2](reproduction/pretrends.csv). The four first stages and F statistics also match. Targets use Goyal_RoadsFinal_JOP.pdf in the deposit. This covers selected tables, without running Stata, rebuilding geographic links or verifying every figure.
@@ -25,4 +27,4 @@ The results provide little support for an electoral reward. The no-road subgroup
 | [Restore the polling station summary in the deposited appendix](findings/f007_summary) | [#15](https://github.com/in-rolls/roads_vote_share/pull/15) | The block repeats the preceding national values, including N = 320. Table 3 correctly uses 93,017 outcomes with mean −8.417. The main fit is unaffected. |
 | [Check the scale of post-delimitation connectivity](findings/f005_dispersion) | [#11](https://github.com/in-rolls/roads_vote_share/pull/11) | The state post-delimitation SD is 8.465, consistent with B2. Scaling the OLS estimate gives +0.434 instead of +0.503 points. |
 
-Run `make check` for all comparisons, including the four Table D5 estimates. The turnout check uses Python 3 and curl to read one checksum-pinned XML file from Raphael Susewind’s repository. Original polling station forms and the village-to-buffer construction files are still needed to establish replacements. All references to table numbers and quotations use the supplied PDF version. Our [earlier review](https://github.com/in-rolls/rural_connectivity) used printed values.
+Run `make check` for all comparisons, including the four Table D5 estimates. The turnout check uses Python 3 and curl to read one checksum-pinned XML file from Raphael Susewind’s repository. Original polling station forms and the village-to-buffer construction files are still needed to establish replacements. All references to table numbers and quotations use the supplied PDF version.
