@@ -1,0 +1,5 @@
+Package: roadsVoteShare
+Type: Project
+Title: Rural Roads and Incumbent Vote Share
+Version: 0.0.1
+Imports: fixest, haven, tidyselect, renv
