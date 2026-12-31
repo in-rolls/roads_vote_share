@@ -1,0 +1,5 @@
+source("R/data.R")
+d <- elections("state", "post")
+stopifnot(nrow(d) == 2086, round(sd(d$x), 3) == 8.465)
+b <- coef(areg(d))
+write.csv(data.frame(source = c("Figure 1", "Table B2", "data"), sd = c(9.8, 8.465, sd(d$x)), effect = b[[1]] * c(9.8, 8.465, sd(d$x))), "findings/f005_dispersion/results.csv", row.names = FALSE)
